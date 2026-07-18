@@ -1,4 +1,3 @@
-# 💫 About Me:
 # Hi there 👋 I'm Shivani Sivasankar<br><br>## 👋 About Me<br><br>I'm a Computer Science student at CMR Institute of Technology with a passion for building secure, scalable, and user-focused software.<br><br>I enjoy developing full-stack web applications using the MERN stack, solving Data Structures & Algorithms problems in Java, and exploring Cloud, DevOps, and AI technologies. I love turning ideas into real-world applications while continuously learning modern software engineering practices.<br><br>Always open to learning, collaborating, and contributing to impactful projects.<br><br>🌱 I'm currently learning **Artificial Intelligence and Machine Learning**
 
 
